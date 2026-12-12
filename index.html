@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UzTravel - Orzuingizdagi Sayohat</title>
+  <link rel="stylesheet" href="./styl.css">
+</head>
+<body>
+
+    <!-- Navigatsiya paneli -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Uz<span>Travel</span></a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#home">Bosh sahifa</a></li>
+                    <li><a href="#tours">Yo'nalishlar</a></li>
+                    <li><a href="#about">Biz haqimizda</a></li>
+                    <li><a href="#contact">Aloqa</a></li>
+                </ul>
+            </nav>
+            <a href="#booking" class="btn-primary">Band qilish</a>
+        </div>
+    </header>
+
+    <!-- Asosiy ekran (Hero section) -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1>Dunyoni biz bilan kashf eting</h1>
+            <p>Eng qulay narxlarda unutilmas sayohatlar, tarixiy shaharlar va ekzotik orollar sizni kutmoqda.</p>
+            
+            <!-- Qidiruv formasi -->
+            <form class="search-box">
+                <input type="text" placeholder="Qayerga bormoqchisiz? (masalan: Samarqand, Dubay)" required>
+                <input type="date" required>
+                <select>
+                    <option value="1">1 kishi</option>
+                    <option value="2">2 kishi</option>
+                    <option value="3">Oila (3+ kishi)</option>
+                </select>
+                <button type="submit" class="btn-primary">Qidirish</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Mashhur yo'nalishlar -->
+    <section id="tours" class="tours-section">
+        <div class="container">
+            <h2 class="section-title">Mashhur Yo'nalishlar</h2>
+            <p class="section-subtitle">Mijozlarimiz eng ko'p tanlayotgan eng yaxshi tur paketlar</p>
+            
+            <div class="tours-grid">
+                <!-- 1-karta -->
+                <div class="tour-card">
+                    <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1596484552834-6a58f850e0a1?auto=format&fit=crop&w=800&q=80');">
+                        <span class="badge">Ommabop</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-meta">
+                            <span>🇺🇿 O'zbekiston</span>
+                            <span>⏱ 3 kun / 2 tun</span>
+                        </div>
+                        <h3>Samarqand va Buxoro bo'ylab</h3>
+                        <p>Registon maydoni, Shohi Zinda va qadimiy Ark qal'asiga unutilmas sayohat.</p>
+                        <div class="card-footer">
+                            <span class="price">$150 <small>/ kishi</small></span>
+                            <a href="#booking" class="btn-outline">Batafsil</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2-karta -->
+                <div class="tour-card">
+                    <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=800&q=80');">
+                        <span class="badge">Chegirma -15%</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-meta">
+                            <span>🇦🇪 BAA</span>
+                            <span>⏱ 7 kun / 6 tun</span>
+                        </div>
+                        <h3>Sehrli Dubay sayohati</h3>
+                        <p>Burj Xalifa, cho'l safarisi va Fors ko'rfazi sohillarida premium dam olish.</p>
+                        <div class="card-footer">
+                            <span class="price">$680 <small>/ kishi</small></span>
+                            <a href="#booking" class="btn-outline">Batafsil</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3-karta -->
+                <div class="tour-card">
+                    <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?auto=format&fit=crop&w=800&q=80');">
+                        <span class="badge">Yangi</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-meta">
+                            <span>🇹🇷 Turkiya</span>
+                            <span>⏱ 5 kun / 4 tun</span>
+                        </div>
+                        <h3>Istanbul: Ikki qit'a uchrashuvi</h3>
+                        <p>Bosfor bo'g'ozida kema sayri, Ayo Sofiya va sharqona bozorlar muhiti.</p>
+                        <div class="card-footer">
+                            <span class="price">$490 <small>/ kishi</small></span>
+                            <a href="#booking" class="btn-outline">Batafsil</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Afzalliklarimiz -->
+    <section id="about" class="features-section">
+        <div class="container">
+            <h2 class="section-title">Nega aynan biz?</h2>
+            <div class="features-grid">
+                <div class="feature-box">
+                    <div class="icon">✈️</div>
+                    <h3>Qulay aviaqatnovlar</h3>
+                    <p>Eng ishonchli aviakompaniyalar bilan to'g'ridan-to'g'ri va arzon reyslar.</p>
+                </div>
+                <div class="feature-box">
+                    <div class="icon">🏨</div>
+                    <h3>4-5 yulduzli mehmonxonalar</h3>
+                    <p>Faqat tekshirilgan, toza va barcha qulayliklarga ega mehmonxonalar.</p>
+                </div>
+                <div class="feature-box">
+                    <div class="icon">🛡️</div>
+                    <h3>24/7 Qo'llab-quvvatlash</h3>
+                    <p>Sayohat davomida har qanday vaziyatda gidlarimiz va operatorlarimiz yoningizda.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Aloqa va Footer -->
+    <footer id="contact" class="footer">
+        <div class="container footer-content">
+            <div class="footer-info">
+                <a href="#" class="logo">Uz<span>Travel</span></a>
+                <p>Sizning ishonchli sayohat hamkoringiz. Dunyoni biz bilan birga kashf eting!</p>
+            </div>
+            <div class="footer-contact">
+                <h4>Biz bilan bog'laning</h4>
+                <p>📍 Toshkent sh., Amir Temur ko'chasi, 15-uy</p>
+                <p>📞 +998 (90) 123-45-67</p>
+                <p>✉️ info@uztravel.uz</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 UzTravel. Barcha huquqlar himoyalangan.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
